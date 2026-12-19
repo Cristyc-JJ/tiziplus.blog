@@ -1,0 +1,52 @@
+:root {
+  /* Aurora Pearl｜极光珍珠 视觉系统 */
+  --ap-bg: #f8f5f0;
+  --ap-bg-alt: #f0eee9;
+  --ap-pearl: #ffffff;
+  --ap-champagne: #d9cbb9;
+  --ap-mint: #a8d8c8;
+  --ap-lavender: #c8b9e8;
+  --ap-rose: #e8bfc2;
+  --ap-text: #243a38;
+  --ap-text-2: #687a72;
+  --ap-accent: #6f9f8b;
+  --ap-accent-deep: #558471;
+
+  /* 4-Tier Glass Material Hierarchy */
+  --glass-hero: linear-gradient(135deg, rgba(255, 255, 255, 0.86) 0%, rgba(248, 245, 240, 0.78) 52%, rgba(217, 203, 185, 0.24) 100%);
+  --glass-content: rgba(255, 255, 255, 0.78);
+  --glass-float: rgba(255, 255, 255, 0.92);
+  --glass-light: rgba(248, 245, 240, 0.68);
+
+  --border-champagne: rgba(217, 203, 185, 0.48);
+  --border-mint: rgba(111, 159, 139, 0.36);
+
+  --r-xl: 32px;
+  --r-card: 22px;
+  --r-float: 20px;
+  --r-sm: 16px;
+  --r-btn: 16px;
+  --r-pill: 999px;
+
+  --sh-hero: 0 22px 54px rgba(36, 58, 56, 0.065), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --sh-content: 0 10px 30px rgba(36, 58, 56, 0.045), inset 0 1px 0 rgba(255, 255, 255, 0.88);
+  --sh-float: 0 18px 44px rgba(36, 58, 56, 0.095), inset 0 1px 0 rgba(255, 255, 255, 0.96);
+
+  /* VitePress Theme Mapping */
+  --vp-c-bg: #f8f5f0;
+  --vp-c-bg-alt: #f0eee9;
+  --vp-c-bg-elv: rgba(255, 255, 255, 0.94);
+  --vp-c-bg-soft: #f0eee9;
+  --vp-c-text-1: #243a38;
+  --vp-c-text-2: #687a72;
+  --vp-c-text-3: #7f9189;
+  --vp-c-brand-1: #6f9f8b;
+  --vp-c-brand-2: #558471;
+  --vp-c-brand-3: #436c5b;
+  --vp-c-brand-soft: rgba(168, 216, 200, 0.25);
+  --vp-c-divider: rgba(217, 203, 185, 0.45);
+  --vp-c-border: rgba(217, 203, 185, 0.55);
+  --vp-layout-max-width: 1440px;
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  --tp-doc-font-size: 16.5px;
+}

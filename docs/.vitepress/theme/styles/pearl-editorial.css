@@ -1,0 +1,240 @@
+/* =========================================================
+   Pearl Editorial｜珍珠杂志式知识阅读空间
+   仅作用于非首页（body.pe-editorial-active），完全保留首页 SpatialHero
+   ========================================================= */
+
+body.pe-editorial-active .VPDoc {
+  padding: 28px 24px 88px !important;
+}
+
+body.pe-editorial-active .VPDoc .container {
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+
+/* 移除传统固定右侧栏，正文采用宽幅杂志式排版（780-900px） */
+body.pe-editorial-active .VPDoc .aside {
+  display: none !important;
+}
+
+body.pe-editorial-active .VPDoc .content,
+body.pe-editorial-active .VPDoc.has-aside .content {
+  padding: 0 !important;
+  max-width: 100% !important;
+}
+
+body.pe-editorial-active .VPDoc .content-container,
+body.pe-editorial-active .VPDoc.has-aside .content-container {
+  max-width: 860px !important;
+  margin: 0 auto !important;
+}
+
+body.pe-editorial-active[data-pe-template='ranking'] .VPDoc .content-container {
+  max-width: 900px !important;
+}
+
+/* 隐藏 VitePress 默认底部的冗余上下篇（已由 PearlArticleFooter 统一接管阅读闭环） */
+body.pe-editorial-active .VPDocFooter {
+  display: none !important;
+}
+
+/* Hero 与正文列左右严格对齐，消除破栏突出感 */
+.pe-hero-breakout {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto 28px;
+}
+
+/* 杂志式正文排版节奏 */
+body.pe-editorial-active .vp-doc {
+  font-size: var(--tp-doc-font-size, 16.5px);
+  line-height: 1.9;
+  color: var(--ap-text);
+}
+
+body.pe-editorial-active .vp-doc p,
+body.pe-editorial-active .vp-doc li {
+  font-size: var(--tp-doc-font-size, 16.5px);
+  line-height: 1.9;
+  margin: 20px 0;
+  color: var(--ap-text);
+}
+
+body.pe-editorial-active .vp-doc ul,
+body.pe-editorial-active .vp-doc ol {
+  padding-left: 1.45em;
+  margin: 18px 0;
+}
+
+body.pe-editorial-active .vp-doc li {
+  margin: 10px 0;
+}
+
+body.pe-editorial-active .vp-doc h2 {
+  position: relative;
+  border-top: 1px solid var(--border-champagne);
+  padding-top: 32px;
+  margin: 46px 0 20px;
+  font-size: 26px;
+  font-weight: 750;
+  line-height: 1.38;
+  letter-spacing: -0.02em;
+  color: var(--ap-text);
+  overflow-wrap: break-word;
+}
+
+body.pe-editorial-active .vp-doc h2::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 56px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--ap-accent), var(--ap-lavender));
+}
+
+body.pe-editorial-active .vp-doc h3 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.45;
+  margin: 30px 0 14px;
+  color: var(--ap-text);
+  overflow-wrap: break-word;
+}
+
+body.pe-editorial-active .vp-doc h4 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 24px 0 10px;
+  color: var(--ap-accent-deep);
+}
+
+body.pe-editorial-active .vp-doc blockquote {
+  margin: 24px 0;
+  padding: 16px 22px;
+  border-left: 3px solid var(--ap-accent);
+  border-radius: 0 var(--r-card) var(--r-card) 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.84), rgba(168, 216, 200, 0.12));
+  box-shadow: var(--sh-content);
+  color: var(--ap-text);
+}
+
+body.pe-editorial-active .vp-doc blockquote p {
+  margin: 6px 0;
+}
+
+/* 表格增强：圆润珍珠玻璃外框 + 充足单元格内边距 + 横向滚动防溢出 */
+body.pe-editorial-active .vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 26px 0;
+  border-radius: var(--r-card);
+  border: 1px solid var(--border-champagne);
+  background: var(--glass-content);
+  box-shadow: var(--sh-content);
+  border-collapse: collapse;
+}
+
+body.pe-editorial-active .vp-doc th,
+body.pe-editorial-active .vp-doc td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-champagne);
+  text-align: left;
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+body.pe-editorial-active .vp-doc th {
+  background: rgba(240, 238, 233, 0.85);
+  color: var(--ap-text-2);
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+body.pe-editorial-active .vp-doc tr:last-child td {
+  border-bottom: none;
+}
+
+body.pe-editorial-active .vp-doc code {
+  background: rgba(217, 203, 185, 0.28);
+  color: var(--ap-text);
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+
+/* Pearl Glass 通用表面 */
+.pe-glass-stage {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 245, 240, 0.82) 55%, rgba(200, 185, 232, 0.14) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border-champagne);
+  border-radius: var(--r-xl);
+  box-shadow: var(--sh-hero);
+}
+
+.pe-glass-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--glass-content);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-champagne);
+  border-radius: var(--r-card);
+  box-shadow: var(--sh-content);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.pe-glass-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-mint);
+  box-shadow: var(--sh-float);
+}
+
+/* 响应式：平板与移动端（320px - 1024px） */
+@media (max-width: 1024px) {
+  body.pe-editorial-active .VPDoc {
+    padding: 20px 18px 96px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.pe-editorial-active .VPDoc {
+    padding: 16px 14px 104px !important;
+  }
+  body.pe-editorial-active .vp-doc h2 {
+    font-size: 21px;
+    margin: 34px 0 16px;
+    padding-top: 24px;
+  }
+  body.pe-editorial-active .vp-doc h3 {
+    font-size: 18px;
+    margin: 24px 0 12px;
+  }
+  body.pe-editorial-active .vp-doc p,
+  body.pe-editorial-active .vp-doc li {
+    font-size: 15.5px;
+    line-height: 1.82;
+    margin: 15px 0;
+  }
+  body.pe-editorial-active .vp-doc th,
+  body.pe-editorial-active .vp-doc td {
+    padding: 11px 12px;
+    font-size: 13.5px;
+  }
+  .pe-glass-stage {
+    border-radius: var(--r-card);
+  }
+}
+
+@media (max-width: 390px) {
+  body.pe-editorial-active .VPDoc {
+    padding: 14px 12px 104px !important;
+  }
+}

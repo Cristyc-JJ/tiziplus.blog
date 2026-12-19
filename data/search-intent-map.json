@@ -1,0 +1,1361 @@
+[
+  {
+    "url": "/ai/chatgpt/",
+    "primaryKeyword": "ChatGPT 网络连接失败排查",
+    "secondaryKeywords": [
+      "AI 网络",
+      "网络使用实验室"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：ChatGPT 网络连接失败排查 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 ChatGPT 网络连接失败排查 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ai/claude/",
+    "primaryKeyword": "Claude 连接异常网络排查",
+    "secondaryKeywords": [
+      "AI 网络",
+      "网络使用实验室"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：Claude 连接异常网络排查 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 Claude 连接异常网络排查 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ai/codex/",
+    "primaryKeyword": "Codex 网络环境与命令行终端代理配置（TUN vs 环境变量）",
+    "secondaryKeywords": [
+      "AI 网络",
+      "网络使用实验室"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：Codex 网络环境与命令行终端代理配置（TUN vs 环境变量） 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 Codex 网络环境与命令行终端代理配置（TUN vs 环境变量） 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ai/gemini/",
+    "primaryKeyword": "Gemini 访问受限原因分析",
+    "secondaryKeywords": [
+      "AI 网络",
+      "网络使用实验室"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：Gemini 访问受限原因分析 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 Gemini 访问受限原因分析 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ai/",
+    "primaryKeyword": "AI 网络使用指南",
+    "secondaryKeywords": [
+      "AI 网络",
+      "网络使用实验室"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：AI 网络使用指南 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 AI 网络使用指南 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/annual/",
+    "primaryKeyword": "2026–2027 跨境网络服务年度行业观察报告（独立研究版）",
+    "secondaryKeywords": [
+      "年度行业观察",
+      "年度行业观察"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：2026–2027 跨境网络服务年度行业观察报告（独立研究版） 相关的选型、成本或技术配置问题",
+    "contentType": "年度报告",
+    "uniqueValue": "需与同支柱主页面明确区分角度或合并定位",
+    "pillar": "6. 年度行业观察",
+    "pillarUrl": "/annual/",
+    "relatedPages": [
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/dalaoyun/",
+    "primaryKeyword": "大佬云（Dalaoyun）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：大佬云（Dalaoyun）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 大佬云（Dalaoyun）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/edge-node/",
+    "primaryKeyword": "边缘节点（EdgeNova）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：边缘节点（EdgeNova）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 边缘节点（EdgeNova）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/guangnianti/",
+    "primaryKeyword": "光年梯（Lightyear）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：光年梯（Lightyear）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 光年梯（Lightyear）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/huanqiuti/",
+    "primaryKeyword": "环球梯（Huanqiuti）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：环球梯（Huanqiuti）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 环球梯（Huanqiuti）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/",
+    "primaryKeyword": "12 家机场品牌资料库",
+    "secondaryKeywords": [
+      "机场品牌库",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：12 家机场品牌资料库 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 12 家机场品牌资料库 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/jilianyun/",
+    "primaryKeyword": "极连云（JilianCloud）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：极连云（JilianCloud）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 极连云（JilianCloud）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/ke-xin-yun/",
+    "primaryKeyword": "可信云（Kosing）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：可信云（Kosing）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 可信云（Kosing）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/kuaili/",
+    "primaryKeyword": "快狸（KuaiLi）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：快狸（KuaiLi）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 快狸（KuaiLi）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/liulianyun/",
+    "primaryKeyword": "榴莲云（Liulianyun）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：榴莲云（Liulianyun）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 榴莲云（Liulianyun）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/shandianshu/",
+    "primaryKeyword": "闪电鼠（Shandianshu）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：闪电鼠（Shandianshu）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 闪电鼠（Shandianshu）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/shenxing/",
+    "primaryKeyword": "神行加速（Shenxing）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：神行加速（Shenxing）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 神行加速（Shenxing）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/sujie/",
+    "primaryKeyword": "速界（SpeedWorld）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：速界（SpeedWorld）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 速界（SpeedWorld）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/brands/yunjiexian/",
+    "primaryKeyword": "云界线（Yunjiexian）品牌档案",
+    "secondaryKeywords": [
+      "品牌档案",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "品牌资料核验与套餐查询",
+    "userQuestion": "用户正在解决：云界线（Yunjiexian）品牌档案 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 云界线（Yunjiexian）品牌档案 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/clients/clash-verge/",
+    "primaryKeyword": "Clash Verge Rev（Mihomo 内核）使用实验室",
+    "secondaryKeywords": [
+      "网络使用实验室",
+      "网络使用实验室"
+    ],
+    "searchIntent": "客户端安装配置与分流实操",
+    "userQuestion": "用户正在解决：Clash Verge Rev（Mihomo 内核）使用实验室 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 Clash Verge Rev（Mihomo 内核）使用实验室 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/clients/",
+    "primaryKeyword": "客户端教程中心",
+    "secondaryKeywords": [
+      "客户端教程",
+      "网络使用实验室"
+    ],
+    "searchIntent": "客户端安装配置与分流实操",
+    "userQuestion": "用户正在解决：客户端教程中心 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 客户端教程中心 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/clients/openclash/",
+    "primaryKeyword": "OpenClash 路由器插件安装与 OpenWrt 旁路由配置指南",
+    "secondaryKeywords": [
+      "客户端教程",
+      "网络使用实验室"
+    ],
+    "searchIntent": "客户端安装配置与分流实操",
+    "userQuestion": "用户正在解决：OpenClash 路由器插件安装与 OpenWrt 旁路由配置指南 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 OpenClash 路由器插件安装与 OpenWrt 旁路由配置指南 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/clients/quantumult-x/",
+    "primaryKeyword": "Quantumult X（圈X）订阅导入与分流规则配置教程",
+    "secondaryKeywords": [
+      "客户端教程",
+      "网络使用实验室"
+    ],
+    "searchIntent": "客户端安装配置与分流实操",
+    "userQuestion": "用户正在解决：Quantumult X（圈X）订阅导入与分流规则配置教程 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 Quantumult X（圈X）订阅导入与分流规则配置教程 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/clients/shadowrocket/",
+    "primaryKeyword": "Shadowrocket（小火箭）订阅导入与 iPhone 分流教程",
+    "secondaryKeywords": [
+      "客户端教程",
+      "网络使用实验室"
+    ],
+    "searchIntent": "客户端安装配置与分流实操",
+    "userQuestion": "用户正在解决：Shadowrocket（小火箭）订阅导入与 iPhone 分流教程 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 Shadowrocket（小火箭）订阅导入与 iPhone 分流教程 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/clients/sing-box/",
+    "primaryKeyword": "sing-box 配置文件基础与现代统一内核使用说明",
+    "secondaryKeywords": [
+      "客户端教程",
+      "网络使用实验室"
+    ],
+    "searchIntent": "客户端安装配置与分流实操",
+    "userQuestion": "用户正在解决：sing-box 配置文件基础与现代统一内核使用说明 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 sing-box 配置文件基础与现代统一内核使用说明 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/clients/stash/",
+    "primaryKeyword": "Stash 客户端使用指南",
+    "secondaryKeywords": [
+      "客户端教程",
+      "网络使用实验室"
+    ],
+    "searchIntent": "客户端安装配置与分流实操",
+    "userQuestion": "用户正在解决：Stash 客户端使用指南 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 Stash 客户端使用指南 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/clients/surge/",
+    "primaryKeyword": "Surge 使用指南",
+    "secondaryKeywords": [
+      "客户端教程",
+      "网络使用实验室"
+    ],
+    "searchIntent": "客户端安装配置与分流实操",
+    "userQuestion": "用户正在解决：Surge 使用指南 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 Surge 使用指南 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/clients/v2rayn/",
+    "primaryKeyword": "v2rayN 安装与多内核节点管理教程（Windows / Linux）",
+    "secondaryKeywords": [
+      "客户端教程",
+      "网络使用实验室"
+    ],
+    "searchIntent": "客户端安装配置与分流实操",
+    "userQuestion": "用户正在解决：v2rayN 安装与多内核节点管理教程（Windows / Linux） 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 v2rayN 安装与多内核节点管理教程（Windows / Linux） 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/compare/annual/",
+    "primaryKeyword": "年付套餐对比",
+    "secondaryKeywords": [
+      "套餐对比",
+      "套餐经济学"
+    ],
+    "searchIntent": "套餐单价与周期成本核算",
+    "userQuestion": "用户正在解决：年付套餐对比 相关的选型、成本或技术配置问题",
+    "contentType": "决策型对比",
+    "uniqueValue": "围绕 年付套餐对比 提供结构化资料与实操依据",
+    "pillar": "3. 套餐经济学",
+    "pillarUrl": "/compare/",
+    "relatedPages": [
+      "/compare/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/compare/",
+    "primaryKeyword": "机场套餐对比中心",
+    "secondaryKeywords": [
+      "套餐对比",
+      "套餐经济学"
+    ],
+    "searchIntent": "套餐单价与周期成本核算",
+    "userQuestion": "用户正在解决：机场套餐对比中心 相关的选型、成本或技术配置问题",
+    "contentType": "决策型对比",
+    "uniqueValue": "围绕 机场套餐对比中心 提供结构化资料与实操依据",
+    "pillar": "3. 套餐经济学",
+    "pillarUrl": "/compare/",
+    "relatedPages": [
+      "/brands/"
+    ]
+  },
+  {
+    "url": "/compare/monthly/",
+    "primaryKeyword": "月付套餐对比",
+    "secondaryKeywords": [
+      "套餐对比",
+      "套餐经济学"
+    ],
+    "searchIntent": "套餐单价与周期成本核算",
+    "userQuestion": "用户正在解决：月付套餐对比 相关的选型、成本或技术配置问题",
+    "contentType": "决策型对比",
+    "uniqueValue": "围绕 月付套餐对比 提供结构化资料与实操依据",
+    "pillar": "3. 套餐经济学",
+    "pillarUrl": "/compare/",
+    "relatedPages": [
+      "/compare/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/compare/multiplier/",
+    "primaryKeyword": "套餐经济学",
+    "secondaryKeywords": [
+      "套餐经济学",
+      "套餐经济学"
+    ],
+    "searchIntent": "套餐单价与周期成本核算",
+    "userQuestion": "用户正在解决：套餐经济学 相关的选型、成本或技术配置问题",
+    "contentType": "决策型对比",
+    "uniqueValue": "围绕 套餐经济学 提供结构化资料与实操依据",
+    "pillar": "3. 套餐经济学",
+    "pillarUrl": "/compare/",
+    "relatedPages": [
+      "/compare/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/compare/traffic/",
+    "primaryKeyword": "流量与永久不限时套餐对比",
+    "secondaryKeywords": [
+      "套餐对比",
+      "套餐经济学"
+    ],
+    "searchIntent": "套餐单价与周期成本核算",
+    "userQuestion": "用户正在解决：流量与永久不限时套餐对比 相关的选型、成本或技术配置问题",
+    "contentType": "决策型对比",
+    "uniqueValue": "围绕 流量与永久不限时套餐对比 提供结构化资料与实操依据",
+    "pillar": "3. 套餐经济学",
+    "pillarUrl": "/compare/",
+    "relatedPages": [
+      "/compare/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/dictionary/",
+    "primaryKeyword": "梯子术语词典",
+    "secondaryKeywords": [
+      "梯子术语词典",
+      "网络技术百科"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：梯子术语词典 相关的选型、成本或技术配置问题",
+    "contentType": "技术型文章",
+    "uniqueValue": "围绕 梯子术语词典 提供结构化资料与实操依据",
+    "pillar": "4. 网络技术百科",
+    "pillarUrl": "/knowledge/",
+    "relatedPages": [
+      "/knowledge/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "primaryKeyword": "常见问题中心（FAQ）",
+    "secondaryKeywords": [
+      "常见问题中心",
+      "网络技术百科"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：常见问题中心（FAQ） 相关的选型、成本或技术配置问题",
+    "contentType": "技术型文章",
+    "uniqueValue": "围绕 常见问题中心（FAQ） 提供结构化资料与实操依据",
+    "pillar": "4. 网络技术百科",
+    "pillarUrl": "/knowledge/",
+    "relatedPages": [
+      "/knowledge/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/guide/beginner/",
+    "primaryKeyword": "新手选购梯子指南",
+    "secondaryKeywords": [
+      "选购指南",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：新手选购梯子指南 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 新手选购梯子指南 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/guide/",
+    "primaryKeyword": "梯子选购指南总览",
+    "secondaryKeywords": [
+      "选购指南",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：梯子选购指南总览 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 梯子选购指南总览 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/guide/pricing/",
+    "primaryKeyword": "梯子价格与付款周期分析",
+    "secondaryKeywords": [
+      "选购指南",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：梯子价格与付款周期分析 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 梯子价格与付款周期分析 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/guide/refund/",
+    "primaryKeyword": "机场退款与售后规则指南",
+    "secondaryKeywords": [
+      "选购指南",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：机场退款与售后规则指南 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 机场退款与售后规则指南 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/guide/risk/",
+    "primaryKeyword": "梯子购买风险与避坑清单",
+    "secondaryKeywords": [
+      "选购指南",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：梯子购买风险与避坑清单 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 梯子购买风险与避坑清单 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/guide/traffic/",
+    "primaryKeyword": "每月流量规划指南",
+    "secondaryKeywords": [
+      "选购指南",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：每月流量规划指南 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 每月流量规划指南 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/",
+    "primaryKeyword": "梯子优选",
+    "secondaryKeywords": [
+      "首页",
+      "全站总览"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：梯子优选 相关的选型、成本或技术配置问题",
+    "contentType": "首页门户",
+    "uniqueValue": "围绕 梯子优选 提供结构化资料与实操依据",
+    "pillar": "全站总览",
+    "pillarUrl": "/",
+    "relatedPages": [
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/knowledge/dns/",
+    "primaryKeyword": "DNS 解析机制与代理防泄露研究",
+    "secondaryKeywords": [
+      "网络技术百科",
+      "网络技术百科"
+    ],
+    "searchIntent": "网络底层原理与协议认知",
+    "userQuestion": "用户正在解决：DNS 解析机制与代理防泄露研究 相关的选型、成本或技术配置问题",
+    "contentType": "技术型文章",
+    "uniqueValue": "围绕 DNS 解析机制与代理防泄露研究 提供结构化资料与实操依据",
+    "pillar": "4. 网络技术百科",
+    "pillarUrl": "/knowledge/",
+    "relatedPages": [
+      "/knowledge/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/knowledge/",
+    "primaryKeyword": "网络科普百科",
+    "secondaryKeywords": [
+      "网络科普",
+      "网络技术百科"
+    ],
+    "searchIntent": "网络底层原理与协议认知",
+    "userQuestion": "用户正在解决：网络科普百科 相关的选型、成本或技术配置问题",
+    "contentType": "技术型文章",
+    "uniqueValue": "围绕 网络科普百科 提供结构化资料与实操依据",
+    "pillar": "4. 网络技术百科",
+    "pillarUrl": "/knowledge/",
+    "relatedPages": [
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/knowledge/ip/",
+    "primaryKeyword": "IPv4/IPv6 与住宅 IP、机房 IP 区别",
+    "secondaryKeywords": [
+      "网络科普",
+      "网络技术百科"
+    ],
+    "searchIntent": "网络底层原理与协议认知",
+    "userQuestion": "用户正在解决：IPv4/IPv6 与住宅 IP、机房 IP 区别 相关的选型、成本或技术配置问题",
+    "contentType": "技术型文章",
+    "uniqueValue": "围绕 IPv4/IPv6 与住宅 IP、机房 IP 区别 提供结构化资料与实操依据",
+    "pillar": "4. 网络技术百科",
+    "pillarUrl": "/knowledge/",
+    "relatedPages": [
+      "/knowledge/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/knowledge/line/",
+    "primaryKeyword": "跨境线路架构科普",
+    "secondaryKeywords": [
+      "网络科普",
+      "网络技术百科"
+    ],
+    "searchIntent": "网络底层原理与协议认知",
+    "userQuestion": "用户正在解决：跨境线路架构科普 相关的选型、成本或技术配置问题",
+    "contentType": "技术型文章",
+    "uniqueValue": "围绕 跨境线路架构科普 提供结构化资料与实操依据",
+    "pillar": "4. 网络技术百科",
+    "pillarUrl": "/knowledge/",
+    "relatedPages": [
+      "/knowledge/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/knowledge/network-performance/",
+    "primaryKeyword": "网络延迟、抖动、丢包与 MTU 解析",
+    "secondaryKeywords": [
+      "网络科普",
+      "网络技术百科"
+    ],
+    "searchIntent": "网络底层原理与协议认知",
+    "userQuestion": "用户正在解决：网络延迟、抖动、丢包与 MTU 解析 相关的选型、成本或技术配置问题",
+    "contentType": "技术型文章",
+    "uniqueValue": "围绕 网络延迟、抖动、丢包与 MTU 解析 提供结构化资料与实操依据",
+    "pillar": "4. 网络技术百科",
+    "pillarUrl": "/knowledge/",
+    "relatedPages": [
+      "/knowledge/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/knowledge/protocol/",
+    "primaryKeyword": "代理传输协议解析",
+    "secondaryKeywords": [
+      "网络科普",
+      "网络技术百科"
+    ],
+    "searchIntent": "网络底层原理与协议认知",
+    "userQuestion": "用户正在解决：代理传输协议解析 相关的选型、成本或技术配置问题",
+    "contentType": "技术型文章",
+    "uniqueValue": "围绕 代理传输协议解析 提供结构化资料与实操依据",
+    "pillar": "4. 网络技术百科",
+    "pillarUrl": "/knowledge/",
+    "relatedPages": [
+      "/knowledge/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/knowledge/proxy/",
+    "primaryKeyword": "代理工作原理与传统 VPN 区别",
+    "secondaryKeywords": [
+      "网络科普",
+      "网络技术百科"
+    ],
+    "searchIntent": "网络底层原理与协议认知",
+    "userQuestion": "用户正在解决：代理工作原理与传统 VPN 区别 相关的选型、成本或技术配置问题",
+    "contentType": "技术型文章",
+    "uniqueValue": "围绕 代理工作原理与传统 VPN 区别 提供结构化资料与实操依据",
+    "pillar": "4. 网络技术百科",
+    "pillarUrl": "/knowledge/",
+    "relatedPages": [
+      "/knowledge/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ranking/airport/",
+    "primaryKeyword": "机场品牌排行榜",
+    "secondaryKeywords": [
+      "梯子排行榜",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：机场品牌排行榜 相关的选型、成本或技术配置问题",
+    "contentType": "决策型研究",
+    "uniqueValue": "围绕 机场品牌排行榜 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ranking/budget/",
+    "primaryKeyword": "2026 低门槛梯子与轻量年付小包分析（¥15–¥99 区间）",
+    "secondaryKeywords": [
+      "梯子选择研究",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：2026 低门槛梯子与轻量年付小包分析（¥15–¥99 区间） 相关的选型、成本或技术配置问题",
+    "contentType": "决策型研究",
+    "uniqueValue": "需与同支柱主页面明确区分角度或合并定位",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ranking/high-speed/",
+    "primaryKeyword": "高速梯子排行榜",
+    "secondaryKeywords": [
+      "梯子排行榜",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：高速梯子排行榜 相关的选型、成本或技术配置问题",
+    "contentType": "决策型研究",
+    "uniqueValue": "围绕 高速梯子排行榜 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ranking/",
+    "primaryKeyword": "梯子优选综合排行榜",
+    "secondaryKeywords": [
+      "梯子排行榜",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：梯子优选综合排行榜 相关的选型、成本或技术配置问题",
+    "contentType": "决策型研究",
+    "uniqueValue": "围绕 梯子优选综合排行榜 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ranking/stable/",
+    "primaryKeyword": "稳定梯子排行榜",
+    "secondaryKeywords": [
+      "梯子排行榜",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：稳定梯子排行榜 相关的选型、成本或技术配置问题",
+    "contentType": "决策型研究",
+    "uniqueValue": "围绕 稳定梯子排行榜 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/ranking/value/",
+    "primaryKeyword": "性价比梯子排行榜",
+    "secondaryKeywords": [
+      "梯子排行榜",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：性价比梯子排行榜 相关的选型、成本或技术配置问题",
+    "contentType": "决策型研究",
+    "uniqueValue": "围绕 性价比梯子排行榜 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/recommend/2026/",
+    "primaryKeyword": "2026梯子推荐榜",
+    "secondaryKeywords": [
+      "年度支柱",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：2026梯子推荐榜 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 2026梯子推荐榜 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/recommend/2027/",
+    "primaryKeyword": "2027梯子推荐榜",
+    "secondaryKeywords": [
+      "年度支柱",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：2027梯子推荐榜 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 2027梯子推荐榜 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/recommend/beginner/",
+    "primaryKeyword": "初次选择梯子研究",
+    "secondaryKeywords": [
+      "梯子选择研究",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：初次选择梯子研究 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 初次选择梯子研究 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/recommend/good/",
+    "primaryKeyword": "好用的梯子推荐",
+    "secondaryKeywords": [
+      "梯子推荐",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：好用的梯子推荐 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 好用的梯子推荐 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/recommend/",
+    "primaryKeyword": "梯子推荐中心",
+    "secondaryKeywords": [
+      "梯子推荐",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：梯子推荐中心 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 梯子推荐中心 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/recommend/long-term/",
+    "primaryKeyword": "长期使用梯子参考",
+    "secondaryKeywords": [
+      "梯子推荐",
+      "梯子选择研究"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：长期使用梯子参考 相关的选型、成本或技术配置问题",
+    "contentType": "研究型文章",
+    "uniqueValue": "围绕 长期使用梯子参考 提供结构化资料与实操依据",
+    "pillar": "1. 梯子选择研究",
+    "pillarUrl": "/recommend/",
+    "relatedPages": [
+      "/recommend/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/reviews/brand-comparison/",
+    "primaryKeyword": "主流机场品牌横向评测",
+    "secondaryKeywords": [
+      "品牌评测",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：主流机场品牌横向评测 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 主流机场品牌横向评测 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/reviews/edge-node/",
+    "primaryKeyword": "边缘节点（EdgeNova）套餐梯度与优惠规则专题拆解",
+    "secondaryKeywords": [
+      "服务与品牌识别",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：边缘节点（EdgeNova）套餐梯度与优惠规则专题拆解 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "需与同支柱主页面明确区分角度或合并定位",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/reviews/",
+    "primaryKeyword": "品牌评测专栏",
+    "secondaryKeywords": [
+      "品牌评测",
+      "服务与品牌识别"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：品牌评测专栏 相关的选型、成本或技术配置问题",
+    "contentType": "品牌档案",
+    "uniqueValue": "围绕 品牌评测专栏 提供结构化资料与实操依据",
+    "pillar": "2. 服务与品牌识别",
+    "pillarUrl": "/brands/",
+    "relatedPages": [
+      "/brands/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/tools/",
+    "primaryKeyword": "套餐计算工具中心",
+    "secondaryKeywords": [
+      "套餐计算工具",
+      "网络使用实验室"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：套餐计算工具中心 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 套餐计算工具中心 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/troubleshooting/dns/",
+    "primaryKeyword": "DNS 解析异常与泄漏排查",
+    "secondaryKeywords": [
+      "故障排查",
+      "网络使用实验室"
+    ],
+    "searchIntent": "连接故障定位与修复",
+    "userQuestion": "用户正在解决：DNS 解析异常与泄漏排查 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 DNS 解析异常与泄漏排查 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/troubleshooting/",
+    "primaryKeyword": "故障排查中心",
+    "secondaryKeywords": [
+      "故障排查",
+      "网络使用实验室"
+    ],
+    "searchIntent": "连接故障定位与修复",
+    "userQuestion": "用户正在解决：故障排查中心 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 故障排查中心 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/troubleshooting/slow/",
+    "primaryKeyword": "晚高峰连接缓慢与视频缓冲排查",
+    "secondaryKeywords": [
+      "故障排查",
+      "网络使用实验室"
+    ],
+    "searchIntent": "连接故障定位与修复",
+    "userQuestion": "用户正在解决：晚高峰连接缓慢与视频缓冲排查 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 晚高峰连接缓慢与视频缓冲排查 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/troubleshooting/subscription/",
+    "primaryKeyword": "订阅更新失败或节点没有变化怎么办？常见报错解决",
+    "secondaryKeywords": [
+      "故障排查",
+      "网络使用实验室"
+    ],
+    "searchIntent": "连接故障定位与修复",
+    "userQuestion": "用户正在解决：订阅更新失败或节点没有变化怎么办？常见报错解决 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 订阅更新失败或节点没有变化怎么办？常见报错解决 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/troubleshooting/timeout/",
+    "primaryKeyword": "所有节点超时（Timeout）应该如何排查？六步自检清单",
+    "secondaryKeywords": [
+      "故障排查",
+      "网络使用实验室"
+    ],
+    "searchIntent": "连接故障定位与修复",
+    "userQuestion": "用户正在解决：所有节点超时（Timeout）应该如何排查？六步自检清单 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 所有节点超时（Timeout）应该如何排查？六步自检清单 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/troubleshooting/tun/",
+    "primaryKeyword": "TUN 虚拟网卡无法启动与系统代理冲突处理指南",
+    "secondaryKeywords": [
+      "故障排查",
+      "网络使用实验室"
+    ],
+    "searchIntent": "连接故障定位与修复",
+    "userQuestion": "用户正在解决：TUN 虚拟网卡无法启动与系统代理冲突处理指南 相关的选型、成本或技术配置问题",
+    "contentType": "教程型文章",
+    "uniqueValue": "围绕 TUN 虚拟网卡无法启动与系统代理冲突处理指南 提供结构化资料与实操依据",
+    "pillar": "5. 网络使用实验室",
+    "pillarUrl": "/clients/",
+    "relatedPages": [
+      "/clients/",
+      "/brands/",
+      "/compare/"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "primaryKeyword": "品牌资料更新日志",
+    "secondaryKeywords": [
+      "品牌资料更新日志",
+      "年度行业观察"
+    ],
+    "searchIntent": "梯子选型研究与决策参考",
+    "userQuestion": "用户正在解决：品牌资料更新日志 相关的选型、成本或技术配置问题",
+    "contentType": "年度报告",
+    "uniqueValue": "围绕 品牌资料更新日志 提供结构化资料与实操依据",
+    "pillar": "6. 年度行业观察",
+    "pillarUrl": "/annual/",
+    "relatedPages": [
+      "/annual/",
+      "/brands/",
+      "/compare/"
+    ]
+  }
+]

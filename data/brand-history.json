@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "edge-node",
+    "name": "边缘节点",
+    "englishName": "EdgeNova",
+    "verificationStatus": "已核验官网与公开套餐",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验 10 档公开套餐"
+      }
+    ]
+  },
+  {
+    "slug": "jilianyun",
+    "name": "极连云",
+    "englishName": "JilianCloud",
+    "verificationStatus": "已核验入口与完整套餐资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验 6 档公开参考套餐"
+      }
+    ]
+  },
+  {
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "englishName": "Lightyear",
+    "verificationStatus": "已核验入口与完整套餐资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验 6 档公开参考套餐"
+      }
+    ]
+  },
+  {
+    "slug": "sujie",
+    "name": "速界",
+    "englishName": "SpeedWorld",
+    "verificationStatus": "已核验公开套餐与品牌资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验 6 档公开套餐"
+      }
+    ]
+  },
+  {
+    "slug": "kuaili",
+    "name": "快狸",
+    "englishName": "KuaiLi",
+    "verificationStatus": "已核验公开套餐与品牌资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验 8 档公开套餐"
+      }
+    ]
+  },
+  {
+    "slug": "ke-xin-yun",
+    "name": "可信云",
+    "englishName": "Kosing",
+    "verificationStatus": "已核验公开套餐与品牌资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验 6 档公开套餐"
+      }
+    ]
+  },
+  {
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "englishName": "Yunjiexian",
+    "verificationStatus": "已核验面板入口与品牌资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验参考起步价（原价 ¥22/月，7 折后约 ¥15.4/月起）"
+      }
+    ]
+  },
+  {
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "englishName": "Dalaoyun",
+    "verificationStatus": "已核验面板入口与品牌资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验参考起步价（原价 ¥23/月，7 折后约 ¥16.1/月起）"
+      }
+    ]
+  },
+  {
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "englishName": "Huanqiuti",
+    "verificationStatus": "已核验面板入口与品牌资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验参考起步价（原价 ¥22/月，7 折后约 ¥15.4/月起）"
+      }
+    ]
+  },
+  {
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "englishName": "Shandianshu",
+    "verificationStatus": "已核验面板入口与品牌资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验参考起步价（原价 ¥22/月，7 折后约 ¥15.4/月起）"
+      }
+    ]
+  },
+  {
+    "slug": "liulianyun",
+    "name": "榴莲云",
+    "englishName": "Liulianyun",
+    "verificationStatus": "已核验面板入口与品牌资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验参考起步价（原价 ¥24/月，7 折后约 ¥16.8/月起）"
+      }
+    ]
+  },
+  {
+    "slug": "shenxing",
+    "name": "神行加速",
+    "englishName": "Shenxing",
+    "verificationStatus": "已核验面板入口与品牌资料",
+    "lastVerified": "2026-12-19",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "完成官网入口、Logo 资产与公开套餐资料建档核验。",
+        "sourceType": "已核验参考起步价（原价 ¥23/月，7 折后约 ¥16.1/月起）"
+      }
+    ]
+  }
+]

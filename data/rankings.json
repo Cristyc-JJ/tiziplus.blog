@@ -1,0 +1,107 @@
+{
+  "annual-2026": {
+    "id": "annual-2026",
+    "title": "2026 年度梯子优选参考榜（公开套餐与规则透明度）",
+    "subtitle": "依据官方接口核验的套餐完整度、x1 倍率规则与多周期灵活性整理。",
+    "criteria": ["站内唯一主推与公开接口透明度", "流量倍率是否为 x1", "同时在线设备数与多周期覆盖"],
+    "updatedAt": "2026-12-19",
+    "items": [
+      { "rank": 1, "slug": "edge-node", "highlight": "唯一主推 · 全线 IPLC · x1 倍率", "reason": "公开披露 10 档完整套餐，含 ¥15 体验、¥89 年付小包及 200G/450G 不限时包，不限设备数。" },
+      { "rank": 2, "slug": "jilianyun", "highlight": "重点次推 · 多站 BGP + 全 IPLC", "reason": "¥18/月起（100GB）至 1TB 档位齐全，含 ¥96 年付体验与 600GB 不限时大包，x1 倍率。" },
+      { "rank": 3, "slug": "guangnianti", "highlight": "重点次推 · Hysteria 2 + VLESS", "reason": "全程 IPLC 物理专线支持现代协议，¥18/月（110GB）与 ¥89/年小包性价比突出。" },
+      { "rank": 4, "slug": "sujie", "highlight": "IEPL 企业专线 · 多端兼容", "reason": "公开接口提供 6 档套餐，支持 Win/Mac/PS/Xbox 多端且不限设备数。" },
+      { "rank": 5, "slug": "kuaili", "highlight": "新手友好 · ¥15/66G 入门", "reason": "BGP 三网优化中转搭配专线备份，提供 ¥15 月付小包与 100G/300G 不限时包。" },
+      { "rank": 6, "slug": "ke-xin-yun", "highlight": "VLESS/Trojan · ¥50 轻量不限时", "reason": "公开梯度规整，提供 ¥50/50G 轻量不限时与 ¥96/年小礼包。" }
+    ]
+  },
+  "annual-2027": {
+    "id": "annual-2027",
+    "title": "2027 年度梯子优选观察榜（协议演进与防失联）",
+    "subtitle": "围绕 Mihomo / sing-box 现代协议兼容、线路检测防失联与跨年双线容灾评估。",
+    "criteria": ["现代传输协议（VLESS / Hysteria 2 / Trojan）支持度", "独立线路检测页防失联能力", "跨年周期与不限时备用弹性"],
+    "updatedAt": "2026-12-19",
+    "items": [
+      { "rank": 1, "slug": "edge-node", "highlight": "唯一主推 · 多周期容灾", "reason": "同时覆盖标准月/年付、¥89 轻量年付与 200G/450G 不限时包，全主流客户端兼容。" },
+      { "rank": 2, "slug": "guangnianti", "highlight": "Hysteria 2 + VLESS 现代协议", "reason": "原生支持前沿低抖动协议，适配 Mihomo 与 sing-box 客户端生态。" },
+      { "rank": 3, "slug": "jilianyun", "highlight": "2.5Gbps 全 IPLC + 600G 备份", "reason": "多站 BGP 入口配合 600GB 不限时大包，适合作为 2027 跨年弹性配置。" },
+      { "rank": 4, "slug": "ke-xin-yun", "highlight": "VLESS / Trojan 加密架构", "reason": "专注现代加密协议与 IEPL 专线，¥50 轻量不限时适合作为跨年热备。" },
+      { "rank": 5, "slug": "sujie", "highlight": "多端 IEPL 持续梯度", "reason": "130GB–1000GB 梯度明确，支持跨年平滑升级。" },
+      { "rank": 6, "slug": "dalaoyun", "highlight": "多线 IEPL + 多地 BGP", "reason": "180+ 节点覆盖较广，适合跨年家庭多终端共享。" }
+    ]
+  },
+  "high-speed": {
+    "id": "high-speed",
+    "title": "高速梯子线路资料榜（IPLC / IEPL 专线）",
+    "subtitle": "按官方披露的跨境专线架构、端口带宽上限与 x1 倍率透明度整理。",
+    "criteria": ["明确披露 IPLC 或 IEPL 跨境专线", "x1 倍率不暗中加速消耗", "亚太核心地区集群覆盖"],
+    "updatedAt": "2026-12-19",
+    "items": [
+      { "rank": 1, "slug": "edge-node", "highlight": "全 IPLC · 最高 2.5Gbps · x1", "reason": "官网说明标注全 IPLC 专线、最高 2.5Gbps 速率与 x1 倍率，晚高峰不限速。" },
+      { "rank": 2, "slug": "jilianyun", "highlight": "多站 BGP + 全 IPLC 2.5Gbps", "reason": "多站 BGP 降低跨网绕路，全 IPLC 最高 2.5Gbps，x1 倍率不限设备。" },
+      { "rank": 3, "slug": "guangnianti", "highlight": "全程 IPLC + Hysteria 2", "reason": "物理专线搭配 Hysteria 2 协议，兼顾高吞吐与独享专线选项。" },
+      { "rank": 4, "slug": "sujie", "highlight": "IEPL 企业专线 · 160+ 节点", "reason": "针对低丢包传输优化，最高提供 1000GB/月跃迁档位。" },
+      { "rank": 5, "slug": "dalaoyun", "highlight": "多线 IEPL + 多地 BGP", "reason": "180+ 节点满足高并发视频流与办公传输。" },
+      { "rank": 6, "slug": "shandianshu", "highlight": "IEPL 双入口冗余", "reason": "双入口 IEPL 降低单入口拥堵风险。" }
+    ]
+  },
+  "stable": {
+    "id": "stable",
+    "title": "稳定梯子资料参考榜（冗余架构与多端长连接）",
+    "subtitle": "聚焦双入口冗余、多站 BGP 接入与独立线路检测页防失联能力。",
+    "criteria": ["双入口或多站 BGP 冗余架构", "多地区节点可切换兜底", "宽松的多设备并发规则"],
+    "updatedAt": "2026-12-19",
+    "items": [
+      { "rank": 1, "slug": "edge-node", "highlight": "200+ 节点 · 不限设备", "reason": "覆盖亚太与欧美多地区，独立检测页可用，不限同时连接客户端数。" },
+      { "rank": 2, "slug": "shandianshu", "highlight": "IEPL 双入口冗余", "reason": "双入口冗余设计降低单点故障风险，侧重日常办公连续性。" },
+      { "rank": 3, "slug": "jilianyun", "highlight": "多站 BGP + 150+ 节点", "reason": "多站 BGP 中转配合全 IPLC 专线，减少晚高峰跨网抖动。" },
+      { "rank": 4, "slug": "sujie", "highlight": "IEPL 企业专线 · 多端稳定", "reason": "160+ 节点面向低丢包长连接优化，不限设备数。" },
+      { "rank": 5, "slug": "dalaoyun", "highlight": "多线 IEPL + 多地 BGP", "reason": "多地 BGP 接入保障家庭多终端在线稳态。" },
+      { "rank": 6, "slug": "liulianyun", "highlight": "IPLC / IEPL 组合", "reason": "120+ 节点地区分布均衡，提升故障切换空间。" }
+    ]
+  },
+  "budget": {
+    "id": "budget",
+    "title": "便宜梯子套餐榜（低门槛月付 & 百元内年付）",
+    "subtitle": "汇总月付 ¥15–¥18 起或年付 ¥89–¥99 以内（含 ¥50 不限时）的已核验方案。",
+    "criteria": ["明确公开 ¥18/月以内或 ¥100/年以内入门档", "剔除虚假超低价无限流量", "核对月度重置规则"],
+    "updatedAt": "2026-12-19",
+    "items": [
+      { "rank": 1, "slug": "edge-node", "highlight": "¥15/月(50G) · ¥89/年(45G/月)", "reason": "兼顾体验月付小包与 ¥89 年付小包，IPLC 专线且 x1 倍率。" },
+      { "rank": 2, "slug": "kuaili", "highlight": "¥15/月(66G) · ¥99/年(66G/月)", "reason": "15 元月付给到 66GB，另有 ¥99/100G 不限时包。" },
+      { "rank": 3, "slug": "sujie", "highlight": "¥15/月(50G) · ¥90/年(70G/月)", "reason": "¥90 年付每月 70GB 流量，折合每月 ¥7.5。" },
+      { "rank": 4, "slug": "ke-xin-yun", "highlight": "¥50 不限时(50G) · ¥96/年", "reason": "全站最低门槛一次性不限时方案（¥50/50G）。" },
+      { "rank": 5, "slug": "guangnianti", "highlight": "¥18/月(110G) · ¥89/年(50G/月)", "reason": "¥89 年付小包搭配全程 IPLC + Hysteria 2。" },
+      { "rank": 6, "slug": "jilianyun", "highlight": "¥18/月(100G) · ¥96/年(60G/月)", "reason": "¥18 月付享 100GB 全 IPLC 专线流量。" }
+    ]
+  },
+  "value": {
+    "id": "value",
+    "title": "性价比梯子成本榜（单 GB 成本与倍率核算）",
+    "subtitle": "按周期实付金额除以有效可用流量（标称流量 ÷ 倍率）计算真实单 GB 成本。",
+    "criteria": ["真实单 GB 成本透明核算", "x1 倍率优先", "覆盖 100GB–300GB 主流档位"],
+    "updatedAt": "2026-12-19",
+    "items": [
+      { "rank": 1, "slug": "edge-node", "highlight": "标准 ¥0.20/GB · 年付 ¥0.16/GB", "reason": "全节点 x1 倍率无暗扣，极界标准 120G 与专享 200G 性价比均衡。" },
+      { "rank": 2, "slug": "guangnianti", "highlight": "入门 ¥18/110G (¥0.16/GB)", "reason": "¥18/月即给 110GB IPLC 流量且 x1 倍率。" },
+      { "rank": 3, "slug": "jilianyun", "highlight": "基础 ¥18/100G (¥0.18/GB)", "reason": "100GB–1TB 全系 x1 倍率，500GB 旗舰档折合 ¥0.12/GB。" },
+      { "rank": 4, "slug": "kuaili", "highlight": "基础 ¥22/150G (¥0.15/GB)", "reason": "150GB 月付 ¥22，灵狸 300GB 月付 ¥35。" },
+      { "rank": 5, "slug": "ke-xin-yun", "highlight": "全档位 ¥0.17/GB 线性定价", "reason": "150G–1200G 按每 25 元 150GB 比例定价。" },
+      { "rank": 6, "slug": "sujie", "highlight": "极速版 ¥25/130G (¥0.19/GB)", "reason": "IEPL 专线配合季/年付多档折扣。" }
+    ]
+  },
+  "beginner": {
+    "id": "beginner",
+    "title": "新手梯子选购参考榜（低试错 & 一键导入）",
+    "subtitle": "适合首次接触机场订阅的新手：支持主流开源客户端、低门槛月付试水。",
+    "criteria": ["支持 Clash Verge Rev / Shadowrocket 一键导入", "具备 ¥15–¥18 月付试错档位", "设备数限制宽松"],
+    "updatedAt": "2026-12-19",
+    "items": [
+      { "rank": 1, "slug": "edge-node", "highlight": "¥15 体验月付 · 不限设备", "reason": "试错成本极低，x1 倍率且不限制同时连接客户端数量。" },
+      { "rank": 2, "slug": "kuaili", "highlight": "新手友好 · ¥15/66G", "reason": "定位新手友好与一键订阅，入门门槛低。" },
+      { "rank": 3, "slug": "sujie", "highlight": "¥15 单月试用 · 全端兼容", "reason": "提供专门单月试用 15 元档位验证本地宽带。" },
+      { "rank": 4, "slug": "huanqiuti", "highlight": "配置简单 · 轻办公入门", "reason": "BGP + IEPL 混合入门，适合普通网页与轻办公。" },
+      { "rank": 5, "slug": "jilianyun", "highlight": "¥18/100G · 档位清晰", "reason": "入门流量充裕（注意无退款条款，先月付测试）。" },
+      { "rank": 6, "slug": "ke-xin-yun", "highlight": "¥50 轻量不限时试水", "reason": "不受月度到期约束的一次性入门选择。" }
+    ]
+  }
+}

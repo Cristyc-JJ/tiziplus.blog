@@ -1,0 +1,72 @@
+[
+  {
+    "term": "IPLC",
+    "fullName": "International Private Leased Circuit",
+    "category": "传输线路",
+    "definition": "国际私有租用线路，通过运营商点对点二层物理/逻辑专用通道完成跨境传输，绕开公网国际出口拥塞段。",
+    "limitation": "采购成本高，实际体验仍受本地宽带接入质量与服务商端口并发控制影响。"
+  },
+  {
+    "term": "IEPL",
+    "fullName": "International Ethernet Private Line",
+    "category": "传输线路",
+    "definition": "国际以太网专线，基于以太网二层封装实现跨境低抖动传输，常见于企业专线与中高端机场节点。",
+    "limitation": "若国内入口机房遭遇攻击或超售严重，仍可能出现短暂波动。"
+  },
+  {
+    "term": "BGP 多线",
+    "fullName": "Border Gateway Protocol Multi-Homing",
+    "category": "路由调度",
+    "definition": "通过边界网关协议让单一入口 IP 同时对接电信、联通、移动等运营商，解决国内段跨网绕路问题。",
+    "limitation": "BGP 仅优化国内入口或海外落地互联，不自动等于后端跨境段走了物理专线。"
+  },
+  {
+    "term": "x1 倍率",
+    "fullName": "1x Traffic Multiplier",
+    "category": "计费规则",
+    "definition": "客户端消耗 1GB 真实网络流量，账户后台严格扣除 1GB 套餐配额，不设置 2 倍或 5 倍隐藏扣费。",
+    "limitation": "部分低价套餐仅普通节点为 x1，高带宽节点仍可能设置更高倍率。"
+  },
+  {
+    "term": "VLESS",
+    "fullName": "VLESS Stateless Protocol",
+    "category": "代理协议",
+    "definition": "Xray-core 生态下的轻量级无状态传输协议，通常搭配 TLS/XTLS-Reality 使用，减少额外加密头开销。",
+    "limitation": "需使用较新的客户端内核（如 Mihomo、sing-box、Xray）方可正常解析。"
+  },
+  {
+    "term": "Hysteria 2",
+    "fullName": "Hysteria 2 (QUIC-based)",
+    "category": "代理协议",
+    "definition": "基于 UDP/QUIC 的现代传输协议，通过主动拥塞控制对抗高丢包、高延迟的弱网环境。",
+    "limitation": "部分运营商或校园网对 UDP 大流量存在 QoS 限速，需实测本地环境适配度。"
+  },
+  {
+    "term": "Mihomo",
+    "fullName": "Mihomo (原 Clash.Meta 内核)",
+    "category": "客户端内核",
+    "definition": "目前桌面端与移动端广泛采用的开源多协议代理内核，支持 VLESS、Hysteria 2、Trojan 与 Rule Providers。",
+    "limitation": "旧版停更的 Clash 客户端无法直接兼容部分新协议字段。"
+  },
+  {
+    "term": "sing-box",
+    "fullName": "sing-box Universal Proxy Platform",
+    "category": "客户端内核",
+    "definition": "统一架构的跨平台通用代理平台，内存占用低，适合桌面端、移动端与软路由部署。",
+    "limitation": "配置语法与 Clash YAML 不同，跨平台迁移需使用对应格式订阅。"
+  },
+  {
+    "term": "TUN 模式",
+    "fullName": "Virtual Network Interface Mode",
+    "category": "系统接管",
+    "definition": "通过创建虚拟网卡接管系统底层三层/四层流量，让不支持系统代理的终端命令行或游戏客户端也能走规则分流。",
+    "limitation": "若 DNS 配置不当或与本地 VPN/加速器冲突，容易导致本地回环或断网。"
+  },
+  {
+    "term": "Fake-IP",
+    "fullName": "Fake-IP DNS Mapping",
+    "category": "DNS 解析",
+    "definition": "代理客户端在本地为域名即时分配保留网段虚拟 IP，省略本地等待真实 DNS 解析的时间，降低首包延迟并避免 DNS 泄露。",
+    "limitation": "部分依赖真实 IP 判断的内网工具或游戏客户端需将对应域名加入 Fake-IP 过滤列表。"
+  }
+]

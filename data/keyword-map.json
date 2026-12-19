@@ -1,0 +1,578 @@
+[
+  {
+    "url": "/ai/chatgpt/",
+    "h1": "ChatGPT 网络连接失败排查：地区限制与流式中断处理",
+    "title": "ChatGPT 网络连接失败排查：地区限制与流式中断处理",
+    "description": "分步排查 ChatGPT 提示地区不可用、频繁验证及输出中途卡死的解决办法。",
+    "primaryKeyword": "ChatGPT 网络连接失败排查",
+    "intent": "AI 网络"
+  },
+  {
+    "url": "/ai/claude/",
+    "h1": "Claude 连接异常网络排查：IP 信誉度与固定出口建议",
+    "title": "Claude 连接异常网络排查：IP 信誉度与固定出口建议",
+    "description": "针对 Anthropic Claude 高敏感度风控，提供固定节点地区与防泄漏建议。",
+    "primaryKeyword": "Claude 连接异常网络排查",
+    "intent": "AI 网络"
+  },
+  {
+    "url": "/ai/codex/",
+    "h1": "在 ~/.zshrc 或 ~/.bashrc 中添加以下函数（端口请替换为客户端实际监听端口）",
+    "title": "Codex 网络环境与命令行终端代理配置（TUN vs 环境变量）",
+    "description": "解决开发者终端调用 Codex CLI、Git、npm 时未走系统代理的超时问题。",
+    "primaryKeyword": "Codex 网络环境与命令行终端代理配置（TUN vs 环境变量）",
+    "intent": "AI 网络"
+  },
+  {
+    "url": "/ai/gemini/",
+    "h1": "Gemini 访问受限原因分析：IP 归属与账号地区匹配",
+    "title": "Gemini 访问受限原因分析：IP 归属与账号地区匹配",
+    "description": "解析 Google Gemini 提示所在地区不支持的常见原因与分流规则检查。",
+    "primaryKeyword": "Gemini 访问受限原因分析",
+    "intent": "AI 网络"
+  },
+  {
+    "url": "/ai/",
+    "h1": "AI 网络使用指南：地区识别原理与连接环境配置总览",
+    "title": "AI 网络使用指南：地区识别原理与连接环境配置总览",
+    "description": "系统讲解主流 AI 服务的 IP 地区识别逻辑、DNS 防泄漏与客户端分流配置。",
+    "primaryKeyword": "AI 网络使用指南",
+    "intent": "AI 网络"
+  },
+  {
+    "url": "/annual/",
+    "h1": "2026–2027 跨境网络服务年度行业观察报告（独立研究版）",
+    "title": "2026–2027 跨境网络服务年度行业观察报告（独立研究版）",
+    "description": "年度行业观察报告：界定 12 家核验样本的资料范围、2026 年三大结构性变化、评价标准、公开数据边界以及 2027 年协议与透明化趋势。",
+    "primaryKeyword": "2026–2027 跨境网络服务年度行业观察报告（独立研究版）",
+    "intent": "年度行业观察"
+  },
+  {
+    "url": "/brands/dalaoyun/",
+    "h1": "大佬云（Dalaoyun）品牌档案：套餐、线路与核验资料",
+    "title": "大佬云（Dalaoyun）品牌档案：套餐、线路与核验资料",
+    "description": "大佬云最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "大佬云（Dalaoyun）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/edge-node/",
+    "h1": "边缘节点（EdgeNova）品牌档案：套餐、线路与核验资料",
+    "title": "边缘节点（EdgeNova）品牌档案：套餐、线路与核验资料",
+    "description": "边缘节点最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "边缘节点（EdgeNova）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/guangnianti/",
+    "h1": "光年梯（Lightyear）品牌档案：套餐、线路与核验资料",
+    "title": "光年梯（Lightyear）品牌档案：套餐、线路与核验资料",
+    "description": "光年梯最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "光年梯（Lightyear）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/huanqiuti/",
+    "h1": "环球梯（Huanqiuti）品牌档案：套餐、线路与核验资料",
+    "title": "环球梯（Huanqiuti）品牌档案：套餐、线路与核验资料",
+    "description": "环球梯最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "环球梯（Huanqiuti）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/",
+    "h1": "12 家机场品牌资料库：入口、套餐与核验档案",
+    "title": "12 家机场品牌资料库：入口、套餐与核验档案",
+    "description": "梯子优选收录的 12 家机场品牌完整资料库，支持对比套餐、线路、客户端与核验日期。",
+    "primaryKeyword": "12 家机场品牌资料库",
+    "intent": "机场品牌库"
+  },
+  {
+    "url": "/brands/jilianyun/",
+    "h1": "极连云（JilianCloud）品牌档案：套餐、线路与核验资料",
+    "title": "极连云（JilianCloud）品牌档案：套餐、线路与核验资料",
+    "description": "极连云最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "极连云（JilianCloud）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/ke-xin-yun/",
+    "h1": "可信云（Kosing）品牌档案：套餐、线路与核验资料",
+    "title": "可信云（Kosing）品牌档案：套餐、线路与核验资料",
+    "description": "可信云最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "可信云（Kosing）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/kuaili/",
+    "h1": "快狸（KuaiLi）品牌档案：套餐、线路与核验资料",
+    "title": "快狸（KuaiLi）品牌档案：套餐、线路与核验资料",
+    "description": "快狸最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "快狸（KuaiLi）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/liulianyun/",
+    "h1": "榴莲云（Liulianyun）品牌档案：套餐、线路与核验资料",
+    "title": "榴莲云（Liulianyun）品牌档案：套餐、线路与核验资料",
+    "description": "榴莲云最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "榴莲云（Liulianyun）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/shandianshu/",
+    "h1": "闪电鼠（Shandianshu）品牌档案：套餐、线路与核验资料",
+    "title": "闪电鼠（Shandianshu）品牌档案：套餐、线路与核验资料",
+    "description": "闪电鼠最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "闪电鼠（Shandianshu）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/shenxing/",
+    "h1": "神行加速（Shenxing）品牌档案：套餐、线路与核验资料",
+    "title": "神行加速（Shenxing）品牌档案：套餐、线路与核验资料",
+    "description": "神行加速最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "神行加速（Shenxing）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/sujie/",
+    "h1": "速界（SpeedWorld）品牌档案：套餐、线路与核验资料",
+    "title": "速界（SpeedWorld）品牌档案：套餐、线路与核验资料",
+    "description": "速界最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "速界（SpeedWorld）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/brands/yunjiexian/",
+    "h1": "云界线（Yunjiexian）品牌档案：套餐、线路与核验资料",
+    "title": "云界线（Yunjiexian）品牌档案：套餐、线路与核验资料",
+    "description": "云界线最新核验档案：官方注册入口、公开套餐价格、线路架构、客户端支持与局限说明（核验于 2026-12-19）。",
+    "primaryKeyword": "云界线（Yunjiexian）品牌档案",
+    "intent": "品牌档案"
+  },
+  {
+    "url": "/clients/clash-verge/",
+    "h1": "Clash Verge Rev（Mihomo 内核）使用实验室：配置、分流与排错",
+    "title": "Clash Verge Rev（Mihomo 内核）使用实验室：配置、分流与排错",
+    "description": "教程型实操手册：从官方仓库校验、订阅导入、规则模式与 TUN 虚拟网卡开启，到连接验证与常见异常处理。",
+    "primaryKeyword": "Clash Verge Rev（Mihomo 内核）使用实验室",
+    "intent": "网络使用实验室"
+  },
+  {
+    "url": "/clients/",
+    "h1": "客户端教程中心：全平台主流代理软件选型与来源核验",
+    "title": "客户端教程中心：全平台主流代理软件选型与来源核验",
+    "description": "汇总 Windows、macOS、iOS、Android 与 OpenWrt 路由器端活跃维护客户端教程。",
+    "primaryKeyword": "客户端教程中心",
+    "intent": "客户端教程"
+  },
+  {
+    "url": "/clients/openclash/",
+    "h1": "OpenClash 路由器插件安装与 OpenWrt 旁路由配置指南",
+    "title": "OpenClash 路由器插件安装与 OpenWrt 旁路由配置指南",
+    "description": "家庭 OpenWrt 软路由部署 OpenClash 的 Fake-IP 模式、DNS 接管与算力要求。",
+    "primaryKeyword": "OpenClash 路由器插件安装与 OpenWrt 旁路由配置指南",
+    "intent": "客户端教程"
+  },
+  {
+    "url": "/clients/quantumult-x/",
+    "h1": "Quantumult X（圈X）订阅导入与分流规则配置教程",
+    "title": "Quantumult X（圈X）订阅导入与分流规则配置教程",
+    "description": "iOS 客户端 Quantumult X 的资源订阅导入、分流策略与低功耗运行设置。",
+    "primaryKeyword": "Quantumult X（圈X）订阅导入与分流规则配置教程",
+    "intent": "客户端教程"
+  },
+  {
+    "url": "/clients/shadowrocket/",
+    "h1": "Shadowrocket（小火箭）订阅导入与 iPhone 分流教程",
+    "title": "Shadowrocket（小火箭）订阅导入与 iPhone 分流教程",
+    "description": "iOS 端 Shadowrocket 的正版获取提醒、订阅添加、全局路由配置与自动更新设置。",
+    "primaryKeyword": "Shadowrocket（小火箭）订阅导入与 iPhone 分流教程",
+    "intent": "客户端教程"
+  },
+  {
+    "url": "/clients/sing-box/",
+    "h1": "sing-box 配置文件基础与现代统一内核使用说明",
+    "title": "sing-box 配置文件基础与现代统一内核使用说明",
+    "description": "讲解 sing-box 的 JSON 配置结构（inbound/outbound/route/dns）与 SRS 规则集。",
+    "primaryKeyword": "sing-box 配置文件基础与现代统一内核使用说明",
+    "intent": "客户端教程"
+  },
+  {
+    "url": "/clients/stash/",
+    "h1": "示例：使用前置语法插入自定义高优先级规则",
+    "title": "Stash 客户端使用指南：苹果生态 Clash 规则兼容与覆写",
+    "description": "介绍 Stash 在 iOS 与 macOS 上的订阅导入、iCloud 同步与规则覆写技巧。",
+    "primaryKeyword": "Stash 客户端使用指南",
+    "intent": "客户端教程"
+  },
+  {
+    "url": "/clients/surge/",
+    "h1": "Surge 使用指南：macOS 与 iOS 高级网络调试与增强模式",
+    "title": "Surge 使用指南：macOS 与 iOS 高级网络调试与增强模式",
+    "description": "面向苹果进阶用户的 Surge 托管配置导入、抓包调试与增强模式指南。",
+    "primaryKeyword": "Surge 使用指南",
+    "intent": "客户端教程"
+  },
+  {
+    "url": "/clients/v2rayn/",
+    "h1": "v2rayN 安装与多内核节点管理教程（Windows / Linux）",
+    "title": "v2rayN 安装与多内核节点管理教程（Windows / Linux）",
+    "description": "开源客户端 v2rayN 的下载核验、Xray/sing-box/Mihomo 内核调度与批量测速教程。",
+    "primaryKeyword": "v2rayN 安装与多内核节点管理教程（Windows / Linux）",
+    "intent": "客户端教程"
+  },
+  {
+    "url": "/compare/annual/",
+    "h1": "年付套餐对比：轻量年付小包与长周期折扣分析",
+    "title": "年付套餐对比：轻量年付小包与长周期折扣分析",
+    "description": "对比 ¥89–¥99 轻量年付小包与标准年付 85 折方案，评估长周期沉没成本。",
+    "primaryKeyword": "年付套餐对比",
+    "intent": "套餐对比"
+  },
+  {
+    "url": "/compare/",
+    "h1": "机场套餐对比中心：月付、年付、流量与倍率横向对照",
+    "title": "机场套餐对比中心：月付、年付、流量与倍率横向对照",
+    "description": "交互式品牌参数对比与真实单 GB 成本计算器，帮助看清套餐背后的真实单价。",
+    "primaryKeyword": "机场套餐对比中心",
+    "intent": "套餐对比"
+  },
+  {
+    "url": "/compare/monthly/",
+    "h1": "月付套餐对比：低门槛试错与标准月付单价核算",
+    "title": "月付套餐对比：低门槛试错与标准月付单价核算",
+    "description": "对比各品牌 ¥15–¥25 月付入门与标准档位，降低初次试错成本。",
+    "primaryKeyword": "月付套餐对比",
+    "intent": "套餐对比"
+  },
+  {
+    "url": "/compare/multiplier/",
+    "h1": "套餐经济学：流量倍率（x1 vs x2/x5）与真实单位成本核算",
+    "title": "套餐经济学：流量倍率（x1 vs x2/x5）与真实单位成本核算",
+    "description": "决策型对比研究：拆解机场套餐标称流量与实际扣费倍率的数学关系，结合 12 家品牌公开套餐数据，计算真实每 GB 成本与周期选型策略。",
+    "primaryKeyword": "套餐经济学",
+    "intent": "套餐经济学"
+  },
+  {
+    "url": "/compare/traffic/",
+    "h1": "流量与永久不限时套餐对比：月度重置与按量计费选择",
+    "title": "流量与永久不限时套餐对比：月度重置与按量计费选择",
+    "description": "对比包月重置套餐与 50G–600G 永久不限时一次性流量包的适用边界。",
+    "primaryKeyword": "流量与永久不限时套餐对比",
+    "intent": "套餐对比"
+  },
+  {
+    "url": "/dictionary/",
+    "h1": "梯子术语词典：IPLC、IEPL、BGP、Mihomo 与 Fake-IP 速查",
+    "title": "梯子术语词典：IPLC、IEPL、BGP、Mihomo 与 Fake-IP 速查",
+    "description": "中文代理与机场领域高频专业术语词典，用准确简明语言解释底层技术概念。",
+    "primaryKeyword": "梯子术语词典",
+    "intent": "梯子术语词典"
+  },
+  {
+    "url": "/faq/",
+    "h1": "常见问题中心（FAQ）：选购、核验、客户端与排障全解答",
+    "title": "常见问题中心（FAQ）：选购、核验、客户端与排障全解答",
+    "description": "梯子优选高频问题库，覆盖品牌核验标准、套餐规则、客户端安装与 AI 网络排查。",
+    "primaryKeyword": "常见问题中心（FAQ）",
+    "intent": "常见问题中心"
+  },
+  {
+    "url": "/guide/beginner/",
+    "h1": "新手选购梯子指南：避开低价陷阱与停更客户端",
+    "title": "新手选购梯子指南：避开低价陷阱与停更客户端",
+    "description": "专为新手设计的入门指南，涵盖客户端准备、月付试水与基础分流设置。",
+    "primaryKeyword": "新手选购梯子指南",
+    "intent": "选购指南"
+  },
+  {
+    "url": "/guide/",
+    "h1": "梯子选购指南总览：从需求评估到付款核对",
+    "title": "梯子选购指南总览：从需求评估到付款核对",
+    "description": "系统梳理挑选梯子与机场服务的五步决策模型与购前必查条款。",
+    "primaryKeyword": "梯子选购指南总览",
+    "intent": "选购指南"
+  },
+  {
+    "url": "/guide/pricing/",
+    "h1": "梯子价格与付款周期分析：如何看懂合理定价区间",
+    "title": "梯子价格与付款周期分析：如何看懂合理定价区间",
+    "description": "解析 IPLC/IEPL 专线与 BGP 中转的带宽成本结构，识别不合理的超低价宣传。",
+    "primaryKeyword": "梯子价格与付款周期分析",
+    "intent": "选购指南"
+  },
+  {
+    "url": "/guide/refund/",
+    "h1": "机场退款与售后规则指南：购买前如何核对服务条款",
+    "title": "机场退款与售后规则指南：购买前如何核对服务条款",
+    "description": "汇总行业常见无退款声明与工单响应边界，减少虚拟订阅服务的售后纠纷。",
+    "primaryKeyword": "机场退款与售后规则指南",
+    "intent": "选购指南"
+  },
+  {
+    "url": "/guide/risk/",
+    "h1": "梯子购买风险与避坑清单：入口失联与隐私安全防范",
+    "title": "梯子购买风险与避坑清单：入口失联与隐私安全防范",
+    "description": "总结仿冒域名、订阅泄露、超长年付锁定与停更软件四大高频风险的防范方法。",
+    "primaryKeyword": "梯子购买风险与避坑清单",
+    "intent": "选购指南"
+  },
+  {
+    "url": "/guide/traffic/",
+    "h1": "每月流量规划指南：不同使用场景真实消耗估算",
+    "title": "每月流量规划指南：不同使用场景真实消耗估算",
+    "description": "根据网页检索、AI 协作、4K 视频与开发同步估算所需月度流量配额。",
+    "primaryKeyword": "每月流量规划指南",
+    "intent": "选购指南"
+  },
+  {
+    "url": "/",
+    "h1": "梯子优选：2026-2027 梯子推荐榜、机场品牌库与网络科普",
+    "title": "梯子优选：2026-2027 梯子推荐榜、机场品牌库与网络科普",
+    "description": "梯子优选（tiziplus.blog）让每一次选择，都有清晰依据：2026-2027 梯子推荐榜、12 家机场品牌资料库、套餐对比、网络科普与客户端教程。",
+    "primaryKeyword": "梯子优选",
+    "intent": "首页"
+  },
+  {
+    "url": "/knowledge/dns/",
+    "h1": "DNS 解析机制与代理防泄露研究：DoH、DoT 与 Fake-IP",
+    "title": "DNS 解析机制与代理防泄露研究：DoH、DoT 与 Fake-IP",
+    "description": "技术型百科：深入解析传统 UDP DNS 污染的成因、加密 DNS（DoH/DoT）的传输机制，以及现代代理客户端 Fake-IP 模式的工作原理与边界限制。",
+    "primaryKeyword": "DNS 解析机制与代理防泄露研究",
+    "intent": "网络技术百科"
+  },
+  {
+    "url": "/knowledge/",
+    "h1": "网络科普百科：线路架构、代理协议与性能指标总览",
+    "title": "网络科普百科：线路架构、代理协议与性能指标总览",
+    "description": "系统讲解跨境代理底层原理、IPLC/IEPL/BGP 线路、DNS 解析与网络性能指标。",
+    "primaryKeyword": "网络科普百科",
+    "intent": "网络科普"
+  },
+  {
+    "url": "/knowledge/ip/",
+    "h1": "IPv4/IPv6 与住宅 IP、机房 IP 区别：出口风控解析",
+    "title": "IPv4/IPv6 与住宅 IP、机房 IP 区别：出口风控解析",
+    "description": "讲解 IP 自治系统属性（ASN）对 AI 平台与流媒体风控识别的影响。",
+    "primaryKeyword": "IPv4/IPv6 与住宅 IP、机房 IP 区别",
+    "intent": "网络科普"
+  },
+  {
+    "url": "/knowledge/line/",
+    "h1": "跨境线路架构科普：直连、中转、BGP、IEPL 与 IPLC 区别",
+    "title": "跨境线路架构科普：直连、中转、BGP、IEPL 与 IPLC 区别",
+    "description": "知识图解百科：通过网络拓扑示意图、三段式传输流图、技术对比表与三大运营商宽带案例，系统解析五种主流跨境线路架构。",
+    "primaryKeyword": "跨境线路架构科普",
+    "intent": "网络技术百科"
+  },
+  {
+    "url": "/knowledge/network-performance/",
+    "h1": "网络延迟、抖动、丢包与 MTU 解析：为什么 Ping 低也会卡",
+    "title": "网络延迟、抖动、丢包与 MTU 解析：为什么 Ping 低也会卡",
+    "description": "拆解影响真实上网体验的四大核心指标，解释低延迟高丢包导致卡顿的原理。",
+    "primaryKeyword": "网络延迟、抖动、丢包与 MTU 解析",
+    "intent": "网络科普"
+  },
+  {
+    "url": "/knowledge/protocol/",
+    "h1": "代理传输协议解析：TCP、UDP、TLS、QUIC 与 Hysteria 2",
+    "title": "代理传输协议解析：TCP、UDP、TLS、QUIC 与 Hysteria 2",
+    "description": "对比主流传输层与加密协议在抗丢包、握手延迟与不同网络环境下的表现。",
+    "primaryKeyword": "代理传输协议解析",
+    "intent": "网络科普"
+  },
+  {
+    "url": "/knowledge/proxy/",
+    "h1": "不经过代理，直接测试本地物理网卡出口 IP 归属",
+    "title": "代理工作原理与传统 VPN 区别：分流规则与隧道差异",
+    "description": "准确区分传统网络层全隧道 VPN 与机场订阅 + 第三方客户端的分流架构。",
+    "primaryKeyword": "代理工作原理与传统 VPN 区别",
+    "intent": "网络科普"
+  },
+  {
+    "url": "/ranking/airport/",
+    "h1": "机场品牌排行榜：12 家基础设施透明度总览",
+    "title": "机场品牌排行榜：12 家基础设施透明度总览",
+    "description": "集中展示 12 家收录机场的面板架构、官方图标与公开套餐核验情况。",
+    "primaryKeyword": "机场品牌排行榜",
+    "intent": "梯子排行榜"
+  },
+  {
+    "url": "/ranking/budget/",
+    "h1": "2026 低门槛梯子与轻量年付小包分析（¥15–¥99 区间）",
+    "title": "2026 低门槛梯子与轻量年付小包分析（¥15–¥99 区间）",
+    "description": "决策型研究：专门拆解 ¥15–¥18 入门月付体验档与 ¥89–¥99 轻量年付小包的真实流量配额、重置成本与限制条件，与综合性价比榜区分。",
+    "primaryKeyword": "2026 低门槛梯子与轻量年付小包分析（¥15–¥99 区间）",
+    "intent": "梯子选择研究"
+  },
+  {
+    "url": "/ranking/high-speed/",
+    "h1": "高速梯子排行榜：IPLC/IEPL 专线与速率参考",
+    "title": "高速梯子排行榜：IPLC/IEPL 专线与速率参考",
+    "description": "汇总披露全线 IPLC 与企业级 IEPL 专线的机场品牌资料，解析影响速率的核心要素。",
+    "primaryKeyword": "高速梯子排行榜",
+    "intent": "梯子排行榜"
+  },
+  {
+    "url": "/ranking/",
+    "h1": "梯子优选综合排行榜：12 家品牌透明资料对照",
+    "title": "梯子优选综合排行榜：12 家品牌透明资料对照",
+    "description": "2026-2027 综合排行榜，依据公开接口透明度、倍率清晰度与多周期覆盖度排序。",
+    "primaryKeyword": "梯子优选综合排行榜",
+    "intent": "梯子排行榜"
+  },
+  {
+    "url": "/ranking/stable/",
+    "h1": "稳定梯子排行榜：多入口冗余与长连接可靠性",
+    "title": "稳定梯子排行榜：多入口冗余与长连接可靠性",
+    "description": "从双入口冗余、多站 BGP 接入与线路检测防失联机制评估连接稳定性。",
+    "primaryKeyword": "稳定梯子排行榜",
+    "intent": "梯子排行榜"
+  },
+  {
+    "url": "/ranking/value/",
+    "h1": "性价比梯子排行榜：真实单 GB 成本与倍率核算",
+    "title": "性价比梯子排行榜：真实单 GB 成本与倍率核算",
+    "description": "结合周期实付价格、流量配额与节点倍率，核算各品牌真实每 GB 成本。",
+    "primaryKeyword": "性价比梯子排行榜",
+    "intent": "梯子排行榜"
+  },
+  {
+    "url": "/recommend/2026/",
+    "h1": "2026梯子推荐榜：好用、稳定、高速梯子与机场品牌全面比较",
+    "title": "2026梯子推荐榜：好用、稳定、高速梯子与机场品牌全面比较",
+    "description": "年度编辑报告：基于 2026-12-19 公开资料核验的 12 家梯子与机场品牌比较，涵盖推荐标准、排名依据、透明品牌卡片、套餐成本计算与典型场景匹配。",
+    "primaryKeyword": "2026梯子推荐榜",
+    "intent": "梯子选择研究"
+  },
+  {
+    "url": "/recommend/2027/",
+    "h1": "2027梯子推荐榜：年度梯子推荐、机场品牌与套餐选购指南",
+    "title": "2027梯子推荐榜：年度梯子推荐、机场品牌与套餐选购指南",
+    "description": "面向2027年的梯子选购指南，整理机场品牌、套餐成本、线路架构、客户端兼容性和服务信息，帮助用户建立合理的选择标准。",
+    "primaryKeyword": "2027梯子推荐榜",
+    "intent": "年度支柱"
+  },
+  {
+    "url": "/recommend/beginner/",
+    "h1": "初次选择梯子研究：从需求识别到首月实测的决策方法",
+    "title": "初次选择梯子研究：从需求识别到首月实测的决策方法",
+    "description": "研究型指南：拆解初次购买跨境网络服务时常见的信息不对称问题，通过公开套餐证据与分阶段实测方法，建立低试错成本的选型路径。",
+    "primaryKeyword": "初次选择梯子研究",
+    "intent": "梯子选择研究"
+  },
+  {
+    "url": "/recommend/good/",
+    "h1": "好用的梯子推荐：标准订阅、x1 倍率与多设备体验",
+    "title": "好用的梯子推荐：标准订阅、x1 倍率与多设备体验",
+    "description": "从标准化订阅兼容、x1 透明倍率与多设备并发规则筛选真正好用的梯子服务。",
+    "primaryKeyword": "好用的梯子推荐",
+    "intent": "梯子推荐"
+  },
+  {
+    "url": "/recommend/",
+    "h1": "梯子推荐中心：2026-2027 年度与多场景优选指南",
+    "title": "梯子推荐中心：2026-2027 年度与多场景优选指南",
+    "description": "汇总 2026/2027 年度梯子推荐、新手推荐、好用梯子与长期使用方案。",
+    "primaryKeyword": "梯子推荐中心",
+    "intent": "梯子推荐"
+  },
+  {
+    "url": "/recommend/long-term/",
+    "h1": "长期使用梯子参考：主力周期与不限时容灾方案",
+    "title": "长期使用梯子参考：主力周期与不限时容灾方案",
+    "description": "面向长期远程办公与学术研究人群，讲解主力订阅与永久不限时备线的配置思路。",
+    "primaryKeyword": "长期使用梯子参考",
+    "intent": "梯子推荐"
+  },
+  {
+    "url": "/reviews/brand-comparison/",
+    "h1": "2026 机场品牌横向比较：套餐结构、单价曲线与适用边界",
+    "title": "2026 机场品牌横向比较：套餐结构、单价曲线与适用边界",
+    "description": "数据分析型对比：从公开透明梯度、多周期单价、流量倍率与售后条款四个维度，横向比较主流机场品牌与套餐结构。",
+    "primaryKeyword": "2026 机场品牌横向比较",
+    "intent": "套餐经济学"
+  },
+  {
+    "url": "/reviews/edge-node/",
+    "h1": "边缘节点（EdgeNova）套餐梯度与优惠规则专题拆解",
+    "title": "边缘节点（EdgeNova）套餐梯度与优惠规则专题拆解",
+    "description": "决策型拆解：聚焦边缘节点 10 档公开套餐的单价曲线、by668/xk808 优惠码适用边界与永久不限时包的成本拐点，完整品牌档案请见品牌识别库。",
+    "primaryKeyword": "边缘节点（EdgeNova）套餐梯度与优惠规则专题拆解",
+    "intent": "服务与品牌识别"
+  },
+  {
+    "url": "/reviews/",
+    "h1": "品牌评测专栏：公开数据核验与优缺点分析",
+    "title": "品牌评测专栏：公开数据核验与优缺点分析",
+    "description": "梯子优选品牌评测中心，坚持不虚构跑分，基于公开资料提供客观优缺点与适用人群分析。",
+    "primaryKeyword": "品牌评测专栏",
+    "intent": "品牌评测"
+  },
+  {
+    "url": "/tools/",
+    "h1": "套餐计算工具中心：单 GB 成本计算与多品牌参数对照",
+    "title": "套餐计算工具中心：单 GB 成本计算与多品牌参数对照",
+    "description": "整合交互式每 GB 成本计算器与 2–4 品牌横向参数对比工具。",
+    "primaryKeyword": "套餐计算工具中心",
+    "intent": "套餐计算工具"
+  },
+  {
+    "url": "/troubleshooting/dns/",
+    "h1": "DNS 解析异常与泄漏排查：网页转圈与地区识别错误修复",
+    "title": "DNS 解析异常与泄漏排查：网页转圈与地区识别错误修复",
+    "description": "讲解代理环境下的 DNS 泄漏检测方法与 Mihomo/sing-box 远程 DNS 修复步骤。",
+    "primaryKeyword": "DNS 解析异常与泄漏排查",
+    "intent": "故障排查"
+  },
+  {
+    "url": "/troubleshooting/",
+    "h1": "故障排查中心：按症状快速定位代理与客户端连接异常",
+    "title": "故障排查中心：按症状快速定位代理与客户端连接异常",
+    "description": "汇总节点超时、连上没网、订阅更新失败、晚高峰卡顿与 TUN 冲突的系统排查步骤。",
+    "primaryKeyword": "故障排查中心",
+    "intent": "故障排查"
+  },
+  {
+    "url": "/troubleshooting/slow/",
+    "h1": "晚高峰连接缓慢与视频缓冲排查：本地宽带与节点切换",
+    "title": "晚高峰连接缓慢与视频缓冲排查：本地宽带与节点切换",
+    "description": "区分本地家庭宽带问题与国际出口拥堵，提供晚高峰节点与协议切换思路。",
+    "primaryKeyword": "晚高峰连接缓慢与视频缓冲排查",
+    "intent": "故障排查"
+  },
+  {
+    "url": "/troubleshooting/subscription/",
+    "h1": "订阅更新失败或节点没有变化怎么办？常见报错解决",
+    "title": "订阅更新失败或节点没有变化怎么办？常见报错解决",
+    "description": "解决导入或刷新订阅时的 Network Error、SSL 报错与被屏蔽域名找回方法。",
+    "primaryKeyword": "订阅更新失败或节点没有变化怎么办？常见报错解决",
+    "intent": "故障排查"
+  },
+  {
+    "url": "/troubleshooting/timeout/",
+    "h1": "所有节点超时（Timeout）应该如何排查？六步自检清单",
+    "title": "所有节点超时（Timeout）应该如何排查？六步自检清单",
+    "description": "从系统时钟误差、套餐状态、订阅刷新到防火墙与手机热点验证的六步排查法。",
+    "primaryKeyword": "所有节点超时（Timeout）应该如何排查？六步自检清单",
+    "intent": "故障排查"
+  },
+  {
+    "url": "/troubleshooting/tun/",
+    "h1": "TUN 虚拟网卡无法启动与系统代理冲突处理指南",
+    "title": "TUN 虚拟网卡无法启动与系统代理冲突处理指南",
+    "description": "解决 Clash Verge Rev / v2rayN 开启 TUN 模式权限不足、网卡冲突与 MTU 异常。",
+    "primaryKeyword": "TUN 虚拟网卡无法启动与系统代理冲突处理指南",
+    "intent": "故障排查"
+  },
+  {
+    "url": "/updates/",
+    "h1": "品牌资料更新日志：12 家机场入口、套餐与核验记录",
+    "title": "品牌资料更新日志：12 家机场入口、套餐与核验记录",
+    "description": "按时间线追踪梯子优选收录的 12 家品牌入口核验、套餐变更与客户端生态动态。",
+    "primaryKeyword": "品牌资料更新日志",
+    "intent": "品牌资料更新日志"
+  }
+]
