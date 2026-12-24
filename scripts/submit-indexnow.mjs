@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const HOST = 'tiziplus.blog';
-const KEY = '10b6811bac024b8c9a2a3e655df47e44';
+const KEY = 'dea6aa0469944f6192f4df7d5f0bf78a';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 
 const inventoryPath = path.join(process.cwd(), 'data', 'content-inventory.json');
