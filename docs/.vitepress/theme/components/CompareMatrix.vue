@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
-import { brandsData, formatPrice, calcPerGb } from '../data/brands';
+import { brandsData, formatPrice, calcPerGb, randomizeAffiliateHref } from '../data/brands';
 
 const selected = ref<string[]>(['edge-node', 'jilianyun', 'guangnianti', 'sujie']);
 
@@ -63,7 +63,7 @@ function entryCost(slug: string): string {
           <tr>
             <td><strong>官方入口</strong></td>
             <td v-for="b in rows" :key="b.slug">
-              <a :href="b.affiliateUrl" target="_blank" rel="noopener noreferrer sponsored">前往查看</a>
+              <a :href="b.affiliateUrl" target="_blank" rel="noopener noreferrer sponsored" @click="randomizeAffiliateHref($event, b)" @auxclick="randomizeAffiliateHref($event, b)">前往查看</a>
             </td>
           </tr>
         </tbody>

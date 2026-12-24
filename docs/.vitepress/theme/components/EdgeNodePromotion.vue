@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { getFeaturedBrand, formatPrice } from '../data/brands';
+import { getFeaturedBrand, formatPrice, randomizeAffiliateHref } from '../data/brands';
 
 const props = withDefaults(defineProps<{
   variant?: 'hero' | 'ranking' | 'inline' | 'footer' | 'sidebar';
@@ -45,7 +45,7 @@ const brand = computed(() => getFeaturedBrand());
         </div>
       </div>
       <div class="lg-promo-actions">
-        <a :href="brand.affiliateUrl" target="_blank" rel="noopener noreferrer sponsored" class="lg-btn-primary">
+        <a :href="brand.affiliateUrl" target="_blank" rel="noopener noreferrer sponsored" class="lg-btn-primary" @click="randomizeAffiliateHref($event, brand)" @auxclick="randomizeAffiliateHref($event, brand)">
           前往官方注册
         </a>
         <a v-if="props.variant !== 'sidebar'" :href="`/brands/${brand.slug}/`" class="lg-btn-ghost">

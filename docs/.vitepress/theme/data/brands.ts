@@ -23,6 +23,7 @@ export interface BrandRecord {
   officialUrl: string | null;
   panelUrl: string | null;
   affiliateUrl: string;
+  affiliateUrls?: string[];
   introduction: string;
   brandPositioning: string;
   plans: BrandPlan[];
@@ -65,4 +66,20 @@ export function formatPrice(v: number | null): string {
 export function calcPerGb(price: number | null, gb: number | null): string {
   if (price === null || !gb || gb <= 0) return '待核实';
   return `¥${(price / gb).toFixed(2)}/GB`;
+}
+
+export function pickAffiliateUrl(brand: BrandRecord): string {
+  const pool = brand.affiliateUrls?.filter(Boolean);
+  if (pool && pool.length > 0) {
+    return pool[Math.floor(Math.random() * pool.length)];
+  }
+  return brand.affiliateUrl;
+}
+
+export function randomizeAffiliateHref(event: MouseEvent, brand: BrandRecord): void {
+  const pool = brand.affiliateUrls?.filter(Boolean);
+  if (!pool || pool.length <= 1) return;
+  const target = event.currentTarget as HTMLAnchorElement | null;
+  if (!target) return;
+  target.href = pool[Math.floor(Math.random() * pool.length)];
 }

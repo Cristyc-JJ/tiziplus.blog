@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { getBrandBySlug, formatPrice } from '../../data/brands';
+import { getBrandBySlug, formatPrice, randomizeAffiliateHref } from '../../data/brands';
 
 const props = withDefaults(defineProps<{
   slug: string;
@@ -39,6 +39,8 @@ const brand = computed(() => getBrandBySlug(props.slug));
           target="_blank"
           rel="noopener noreferrer sponsored"
           class="lg-btn-primary"
+          @click="randomizeAffiliateHref($event, brand)"
+          @auxclick="randomizeAffiliateHref($event, brand)"
         >
           官方入口
         </a>

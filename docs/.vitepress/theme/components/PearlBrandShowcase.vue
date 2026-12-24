@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { getFeaturedBrand, formatPrice } from '../data/brands';
+import { getFeaturedBrand, formatPrice, randomizeAffiliateHref } from '../data/brands';
 
 const props = withDefaults(defineProps<{
   variant?: 'spotlight' | 'dossier' | 'editorial' | 'post-solution' | 'footer-light';
@@ -74,6 +74,8 @@ const isCompact = computed(() => props.variant === 'editorial' || props.variant 
           target="_blank"
           rel="noopener noreferrer sponsored"
           class="lg-btn-primary"
+          @click="randomizeAffiliateHref($event, brand)"
+          @auxclick="randomizeAffiliateHref($event, brand)"
         >
           前往官方注册入口
         </a>

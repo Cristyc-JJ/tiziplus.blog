@@ -2,7 +2,7 @@
 import { computed } from 'vue';
 import { useData } from 'vitepress';
 import { usePearlTemplate } from '../composables/usePearlTemplate';
-import { getBrandBySlug, formatPrice } from '../data/brands';
+import { getBrandBySlug, formatPrice, randomizeAffiliateHref } from '../data/brands';
 import PearlArticleMeta from './PearlArticleMeta.vue';
 import PearlArticleTOC from './PearlArticleTOC.vue';
 
@@ -101,6 +101,8 @@ const topicTags = computed(() => {
                 target="_blank"
                 rel="noopener noreferrer sponsored"
                 class="lg-btn-primary pe-brand-cta"
+                @click="randomizeAffiliateHref($event, brand)"
+                @auxclick="randomizeAffiliateHref($event, brand)"
               >
                 前往官方入口
               </a>

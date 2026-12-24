@@ -2,7 +2,7 @@
 import { computed } from 'vue';
 import { useData } from 'vitepress';
 import rankingsRaw from '../../../../data/rankings.json';
-import { getBrandBySlug, formatPrice } from '../data/brands';
+import { getBrandBySlug, formatPrice, randomizeAffiliateHref } from '../data/brands';
 
 const props = defineProps<{
   rankingId?: string;
@@ -70,6 +70,8 @@ const items = computed(() =>
             target="_blank"
             rel="noopener noreferrer sponsored"
             class="lg-btn-primary"
+            @click="randomizeAffiliateHref($event, item.brand)"
+            @auxclick="randomizeAffiliateHref($event, item.brand)"
           >
             官方入口
           </a>

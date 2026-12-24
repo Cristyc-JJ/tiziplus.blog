@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { BrandRecord } from '../data/brands';
-import { formatPrice } from '../data/brands';
+import { formatPrice, randomizeAffiliateHref } from '../data/brands';
 
 defineProps<{
   brand: BrandRecord;
@@ -42,7 +42,7 @@ defineProps<{
 
     <div class="lg-bcard-actions">
       <a :href="`/brands/${brand.slug}/`" class="lg-btn-ghost">查看档案</a>
-      <a :href="brand.affiliateUrl" target="_blank" rel="noopener noreferrer sponsored" class="lg-btn-primary">官网入口</a>
+      <a :href="brand.affiliateUrl" target="_blank" rel="noopener noreferrer sponsored" class="lg-btn-primary" @click="randomizeAffiliateHref($event, brand)" @auxclick="randomizeAffiliateHref($event, brand)">官网入口</a>
     </div>
   </article>
 </template>
